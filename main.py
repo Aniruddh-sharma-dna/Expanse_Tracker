@@ -88,7 +88,7 @@ def load_data():
                 })
 
         print("📂 Loaded expenses!")
-        time.sleep(0.5)
+        time.sleep(0.3)
 
     except FileNotFoundError:
         print("No saved file found.")
@@ -97,21 +97,21 @@ def load_data():
 # Menu System
 while True:
     print("\n--- MENU ---")
-    time.sleep(0.5)
+    time.sleep(0.2)
     print("1. ADD EXPENSE")
-    time.sleep(0.5)
+    time.sleep(0.2)
     print("2. VIEW EXPENSES")
-    time.sleep(0.5)
+    time.sleep(0.2)
     print("3. TOTAL EXPENSES")
-    time.sleep(0.5)
+    time.sleep(0.2)
     print("4. FILTER BY CATEGORY")
-    time.sleep(0.5)
+    time.sleep(0.2)
     print("5. SAVE DATA")
-    time.sleep(0.5)
+    time.sleep(0.2)
     print("6. LOAD DATA")
-    time.sleep(0.5)
+    time.sleep(0.2)
     print("7. EXIT")
-    time.sleep(0.5)
+    time.sleep(0.2)
 
     choice = input("Enter Your Choice: ")
 
